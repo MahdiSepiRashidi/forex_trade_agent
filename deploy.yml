@@ -1,0 +1,33 @@
+name: Deploy to Windows VPS
+
+on:
+  push:
+    branches:
+      - main  # Trigger deployment on pushes to main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Deploy to Windows VPS via SSH
+        uses: appleboy/ssh-action@master
+        with:
+          host: ${{ secrets.VPS_HOST }}
+          username: ${{ secrets.VPS_USER }}
+          key: ${{ secrets.VPS_SSH_KEY }}
+          port: ${{ secrets.VPS_PORT }}
+          script: |
+            cd C:\Users\Administrator\forex_trade_agent  REM Change to your actual project directory
+            git pull origin main
+            REM Check if .venv exists; if not, create it
+            if not exist ".venv\Scripts\activate.bat" (
+                python -m venv .venv
+            )
+            call .venv\Scripts\activate.bat
+            pip install -r requirements.txt
+            REM Optionally, stop any running instance of your app
+            taskkill /F /IM python.exe
