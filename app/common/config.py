@@ -1,12 +1,19 @@
+import configparser
+
+
 class Config:
     def __init__(self):
+        config = configparser.ConfigParser()
+        config.read(r'config.ini')
+        print(config)
+
         #Software configuration
         self.LOG_FILE = "logs/app.log"
 
 
         #Strategy configuration
-        self.SYMBOL = "EURUSD"
-        self.STRATEGY = "A"
+        self.SYMBOL = config["USER"]["trade_symbol"]
+        self.STRATEGY = config["USER"]["strategy_name"]
         #TODO choose time frame
         #self.TIME_FRAME = mt5.TIMEFRAME_M1
 

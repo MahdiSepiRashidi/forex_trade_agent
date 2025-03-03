@@ -124,3 +124,82 @@
 2025-03-03 03:00:18,431 - INFO - app.common.logger - MetaTrader 5 initiated successfully!
 2025-03-03 03:00:18,659 - INFO - app.common.logger - Strategy A in progress, this strategy trades hourly...
 2025-03-03 03:00:18,659 - INFO - app.common.logger - Current open price of the candle: 1.04159
+2025-03-03 04:06:13,906 - INFO - app.common.logger - logger loaded successfully!
+2025-03-03 04:06:18,547 - INFO - app.common.logger - Robot started
+2025-03-03 04:06:20,785 - INFO - app.common.logger - MetaTrader 5 initiated successfully!
+2025-03-03 04:06:20,973 - INFO - app.common.logger - Strategy A in progress, this strategy trades hourly...
+2025-03-03 04:06:20,973 - INFO - app.common.logger - Current open price of the candle: 1.04145
+2025-03-03 04:06:21,180 - INFO - app.common.logger - predicted close price of the next candle: [[1.04336693]]
+2025-03-03 04:06:21,180 - INFO - app.common.logger - strategy decided to BUY
+2025-03-03 04:06:21,394 - INFO - app.common.logger - order stablished OrderSendResult(retcode=10009, deal=52139936798, order=52185044394, volume=0.1, price=1.04148, bid=1.04145, ask=1.04148, comment='Request executed', request_id=713548669, retcode_external=0, request=TradeRequest(action=1, magic=234000, order=0, symbol='EURUSD', volume=0.1, price=1.04148, stoplimit=0.0, sl=0.0, tp=0.0, deviation=20, type=0, type_filling=1, type_time=0, expiration=0, comment='Python automated trade', position=0, position_by=0))
+2025-03-03 04:06:21,394 - INFO - app.common.logger - Waiting for 3223.61 seconds until the next hourly candle...
+2025-03-03 04:06:56,026 - INFO - app.common.logger - logger loaded successfully!
+2025-03-03 04:07:00,489 - INFO - app.common.logger - Robot started
+2025-03-03 04:07:00,501 - INFO - app.common.logger - MetaTrader 5 initiated successfully!
+2025-03-03 04:07:00,640 - INFO - app.common.logger - Strategy A in progress, this strategy trades hourly...
+2025-03-03 04:07:00,641 - INFO - app.common.logger - Current open price of the candle: 1.04163
+2025-03-03 04:07:00,737 - INFO - app.common.logger - predicted close price of the next candle: [[1.04345023]]
+2025-03-03 04:07:00,737 - INFO - app.common.logger - strategy decided to BUY
+2025-03-03 04:07:00,835 - INFO - app.common.logger - order stablished OrderSendResult(retcode=10009, deal=52139939856, order=52185047977, volume=0.1, price=1.04166, bid=1.04163, ask=1.04166, comment='Request executed', request_id=713548670, retcode_external=0, request=TradeRequest(action=1, magic=234000, order=0, symbol='EURUSD', volume=0.1, price=1.04166, stoplimit=0.0, sl=0.0, tp=0.0, deviation=20, type=0, type_filling=1, type_time=0, expiration=0, comment='Python automated trade', position=0, position_by=0))
+2025-03-03 04:07:00,835 - INFO - app.common.logger - Waiting for 3184.16 seconds until the next hourly candle...
+2025-03-03 04:08:46,105 - INFO - app.common.logger - logger loaded successfully!
+2025-03-03 04:08:51,104 - INFO - app.common.logger - Robot started
+2025-03-03 04:08:51,120 - INFO - app.common.logger - MetaTrader 5 initiated successfully!
+2025-03-03 04:08:51,283 - INFO - app.common.logger - Strategy A in progress, this strategy trades hourly...
+2025-03-03 04:08:51,283 - INFO - app.common.logger - Current open price of the candle: 1.04142
+2025-03-03 04:08:51,470 - INFO - app.common.logger - predicted close price of the next candle: [[1.04335305]]
+2025-03-03 04:08:51,470 - INFO - app.common.logger - strategy decided to BUY
+2025-03-03 04:08:51,565 - INFO - app.common.logger - order stablished OrderSendResult(retcode=10009, deal=52139946902, order=52185055579, volume=0.1, price=1.04145, bid=1.04142, ask=1.04145, comment='Request executed', request_id=713548671, retcode_external=0, request=TradeRequest(action=1, magic=234000, order=0, symbol='EURUSD', volume=0.1, price=1.04145, stoplimit=0.0, sl=0.0, tp=0.0, deviation=20, type=0, type_filling=1, type_time=0, expiration=0, comment='Python automated trade', position=0, position_by=0))
+2025-03-03 04:08:51,565 - INFO - app.common.logger - Waiting for 3073.43 seconds until the next hourly candle...
+2025-03-03 04:12:36,724 - INFO - app.common.logger - logger loaded successfully!
+2025-03-03 04:12:41,293 - INFO - app.common.logger - Robot started
+2025-03-03 04:12:41,293 - INFO - app.common.logger - MetaTrader 5 initiated successfully!
+2025-03-03 04:12:41,442 - INFO - app.common.logger - Strategy A in progress, this strategy trades hourly...
+2025-03-03 04:12:41,442 - INFO - app.common.logger - Current open price of the candle: 1.04109
+2025-03-03 04:12:41,627 - INFO - app.common.logger - predicted close price of the next candle: [[1.04320031]]
+2025-03-03 04:12:41,627 - INFO - app.common.logger - strategy decided to BUY
+2025-03-03 04:12:41,738 - INFO - app.common.logger - order stablished OrderSendResult(retcode=10009, deal=52139963858, order=52185073896, volume=0.1, price=1.04115, bid=1.04112, ask=1.04115, comment='Request executed', request_id=713548672, retcode_external=0, request=TradeRequest(action=1, magic=234000, order=0, symbol='EURUSD', volume=0.1, price=1.04115, stoplimit=0.0, sl=0.0, tp=0.0, deviation=20, type=0, type_filling=1, type_time=0, expiration=0, comment='Python automated trade', position=0, position_by=0))
+2025-03-03 04:12:41,738 - INFO - app.common.logger - Waiting for 2843.26 seconds until the next hourly candle...
+2025-03-03 04:14:08,870 - INFO - app.common.logger - logger loaded successfully!
+2025-03-03 04:14:13,651 - INFO - app.common.logger - Robot started
+2025-03-03 04:14:13,662 - INFO - app.common.logger - MetaTrader 5 initiated successfully!
+2025-03-03 04:14:13,812 - INFO - app.common.logger - Strategy A in progress, this strategy trades hourly...
+2025-03-03 04:14:13,812 - INFO - app.common.logger - Current open price of the candle: 1.0414
+2025-03-03 04:14:13,996 - INFO - app.common.logger - predicted close price of the next candle: [[1.04334378]]
+2025-03-03 04:14:13,996 - INFO - app.common.logger - strategy decided to BUY
+2025-03-03 04:14:14,097 - INFO - app.common.logger - order stablished OrderSendResult(retcode=10009, deal=52139972161, order=52185082849, volume=0.1, price=1.04143, bid=1.0414, ask=1.04143, comment='Request executed', request_id=713548673, retcode_external=0, request=TradeRequest(action=1, magic=234000, order=0, symbol='EURUSD', volume=0.1, price=1.04143, stoplimit=0.0, sl=0.0, tp=0.0, deviation=20, type=0, type_filling=1, type_time=0, expiration=0, comment='Python automated trade', position=0, position_by=0))
+2025-03-03 04:14:14,098 - INFO - app.common.logger - Waiting for 2750.90 seconds until the next hourly candle...
+2025-03-03 04:19:40,352 - INFO - app.common.logger - logger loaded successfully!
+2025-03-03 04:19:44,855 - INFO - app.common.logger - Robot started
+2025-03-03 04:19:47,060 - INFO - app.common.logger - MetaTrader 5 initiated successfully!
+2025-03-03 04:19:47,241 - INFO - app.common.logger - Strategy A in progress, this strategy trades hourly...
+2025-03-03 04:19:47,241 - INFO - app.common.logger - Current open price of the candle: 1.04116
+2025-03-03 04:19:47,444 - INFO - app.common.logger - predicted close price of the next candle: [[1.04323271]]
+2025-03-03 04:19:47,444 - INFO - app.common.logger - strategy decided to BUY
+2025-03-03 04:19:47,541 - INFO - app.common.logger - order stablished OrderSendResult(retcode=10009, deal=52139995398, order=52185108152, volume=0.1, price=1.04123, bid=1.0412, ask=1.04123, comment='Request executed', request_id=749181483, retcode_external=0, request=TradeRequest(action=1, magic=234000, order=0, symbol='EURUSD', volume=0.1, price=1.04123, stoplimit=0.0, sl=0.0, tp=0.0, deviation=20, type=0, type_filling=1, type_time=0, expiration=0, comment='Python automated trade', position=0, position_by=0))
+2025-03-03 04:19:47,541 - INFO - app.common.logger - Waiting for 2417.46 seconds until the next hourly candle...
+2025-03-03 04:19:52,425 - INFO - app.common.logger - logger loaded successfully!
+2025-03-03 04:19:56,910 - INFO - app.common.logger - Robot started
+2025-03-03 04:19:56,921 - INFO - app.common.logger - MetaTrader 5 initiated successfully!
+2025-03-03 04:19:57,077 - INFO - app.common.logger - Strategy A in progress, this strategy trades hourly...
+2025-03-03 04:19:57,078 - INFO - app.common.logger - Current open price of the candle: 1.04116
+2025-03-03 04:19:57,185 - INFO - app.common.logger - predicted close price of the next candle: [[1.04323271]]
+2025-03-03 04:19:57,185 - INFO - app.common.logger - strategy decided to BUY
+2025-03-03 04:19:57,282 - INFO - app.common.logger - order stablished OrderSendResult(retcode=10009, deal=52139996322, order=52185109211, volume=0.1, price=1.04119, bid=1.04116, ask=1.04119, comment='Request executed', request_id=749181484, retcode_external=0, request=TradeRequest(action=1, magic=234000, order=0, symbol='EURUSD', volume=0.1, price=1.04119, stoplimit=0.0, sl=0.0, tp=0.0, deviation=20, type=0, type_filling=1, type_time=0, expiration=0, comment='Python automated trade', position=0, position_by=0))
+2025-03-03 04:19:57,283 - INFO - app.common.logger - Waiting for 2407.72 seconds until the next hourly candle...
+2025-03-03 10:31:08,259 - INFO - app.common.logger - logger loaded successfully!
+2025-03-03 10:32:00,230 - INFO - app.common.logger - logger loaded successfully!
+2025-03-03 10:32:09,974 - INFO - app.common.logger - logger loaded successfully!
+2025-03-03 10:32:30,471 - INFO - app.common.logger - Robot started
+2025-03-03 10:32:35,587 - INFO - app.common.logger - MetaTrader 5 initiated successfully!
+2025-03-03 10:32:35,942 - INFO - app.common.logger - Strategy A in progress, this strategy trades hourly...
+2025-03-03 10:32:35,942 - INFO - app.common.logger - Current open price of the candle: 1.0407
+2025-03-03 10:32:36,110 - INFO - app.common.logger - predicted close price of the next candle: [[1.04374214]]
+2025-03-03 10:32:36,110 - INFO - app.common.logger - strategy decided to BUY
+2025-03-03 10:32:36,223 - INFO - app.common.logger - order stablished OrderSendResult(retcode=10009, deal=52141551812, order=52186795423, volume=0.1, price=1.04073, bid=1.0407, ask=1.04073, comment='Request executed', request_id=3015172142, retcode_external=0, request=TradeRequest(action=1, magic=234000, order=0, symbol='EURUSD', volume=0.1, price=1.04073, stoplimit=0.0, sl=0.0, tp=0.0, deviation=20, type=0, type_filling=1, type_time=0, expiration=0, comment='Python automated trade', position=0, position_by=0))
+2025-03-03 10:32:36,224 - INFO - app.common.logger - Waiting for 1648.78 seconds until the next hourly candle...
+2025-03-03 11:00:05,001 - INFO - app.common.logger - Current open price of the candle: 1.04043
+2025-03-03 11:00:05,319 - INFO - app.common.logger - predicted close price of the next candle: [[1.04355128]]
+2025-03-03 11:00:05,319 - INFO - app.common.logger - strategy decided to BUY
+2025-03-03 11:00:05,420 - INFO - app.common.logger - order stablished OrderSendResult(retcode=10009, deal=52141711231, order=52186965668, volume=0.1, price=1.04044, bid=1.04042, ask=1.04044, comment='Request executed', request_id=3015172143, retcode_external=0, request=TradeRequest(action=1, magic=234000, order=0, symbol='EURUSD', volume=0.1, price=1.04044, stoplimit=0.0, sl=0.0, tp=0.0, deviation=20, type=0, type_filling=1, type_time=0, expiration=0, comment='Python automated trade', position=0, position_by=0))
+2025-03-03 11:00:05,420 - INFO - app.common.logger - Waiting for 3599.58 seconds until the next hourly candle...

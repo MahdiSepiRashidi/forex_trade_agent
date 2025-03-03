@@ -1,6 +1,6 @@
 # forex_trade_agent
 
-Starting the application process
+stablishing Local environment
 
 1. create the virtual python environment
     python version should be 3.12
