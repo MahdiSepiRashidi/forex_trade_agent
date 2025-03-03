@@ -1,0 +1,126 @@
+2025-03-01 21:03:19,440 - INFO - app.common.logger - logger loaded successfully!
+2025-03-01 21:03:24,300 - INFO - app.common.logger - main function started
+2025-03-01 21:03:26,918 - INFO - app.common.logger - Connected to MetaTrader 5. Starting the trading loop for EURUSD.
+2025-03-01 21:03:26,918 - INFO - app.common.logger - Waiting for 3398.08 seconds until the next hourly candle...
+2025-03-01 22:28:48,470 - INFO - app.common.logger - logger loaded successfully!
+2025-03-01 22:29:22,797 - INFO - app.common.logger - logger loaded successfully!
+2025-03-01 22:30:31,385 - INFO - app.common.logger - logger loaded successfully!
+2025-03-01 22:30:46,680 - INFO - app.common.logger - logger loaded successfully!
+2025-03-01 22:31:26,977 - INFO - app.common.logger - logger loaded successfully!
+2025-03-01 22:31:40,380 - INFO - app.common.logger - logger loaded successfully!
+2025-03-01 22:31:40,387 - INFO - app.common.logger - main function started
+2025-03-01 22:31:54,339 - INFO - app.common.logger - Connected to MetaTrader 5. Starting the trading loop for EURUSD.
+2025-03-01 22:31:54,339 - INFO - app.common.logger - Strategy A executed
+2025-03-01 22:31:54,339 - INFO - app.common.logger - Shutting down MetaTrader 5 connection...
+2025-03-02 00:39:23,872 - INFO - app.common.logger - logger loaded successfully!
+2025-03-02 00:39:54,548 - INFO - app.common.logger - logger loaded successfully!
+2025-03-02 00:40:02,650 - INFO - app.common.logger - main function started
+2025-03-02 00:40:05,154 - INFO - app.common.logger - Connected to MetaTrader 5. Starting the trading loop for EURUSD.
+2025-03-02 00:40:05,155 - INFO - app.common.logger - Strategy A executed
+2025-03-02 00:40:05,158 - INFO - app.common.logger - Shutting down MetaTrader 5 connection...
+2025-03-02 00:41:23,457 - INFO - app.common.logger - logger loaded successfully!
+2025-03-02 00:41:31,372 - INFO - app.common.logger - main function started
+2025-03-02 00:41:33,821 - INFO - app.common.logger - Connected to MetaTrader 5. Starting the trading loop for EURUSD.
+2025-03-02 00:41:33,821 - INFO - app.common.logger - Strategy A executed
+2025-03-02 00:43:49,916 - INFO - app.common.logger - logger loaded successfully!
+2025-03-02 00:43:58,120 - INFO - app.common.logger - main function started
+2025-03-02 00:44:00,626 - INFO - app.common.logger - Connected to MetaTrader 5. Starting the trading loop for EURUSD.
+2025-03-02 00:44:00,626 - INFO - app.common.logger - Strategy A executed
+2025-03-02 00:44:45,295 - INFO - app.common.logger - logger loaded successfully!
+2025-03-02 00:44:53,489 - INFO - app.common.logger - main function started
+2025-03-02 00:44:56,050 - INFO - app.common.logger - Connected to MetaTrader 5. Starting the trading loop for EURUSD.
+2025-03-02 00:44:56,050 - INFO - app.common.logger - Strategy A executed
+2025-03-02 00:45:40,926 - INFO - app.common.logger - logger loaded successfully!
+2025-03-02 00:45:48,933 - INFO - app.common.logger - main function started
+2025-03-02 00:45:51,393 - INFO - app.common.logger - Connected to MetaTrader 5. Starting the trading loop for EURUSD.
+2025-03-02 00:45:51,393 - INFO - app.common.logger - Strategy A executed
+2025-03-02 00:48:38,050 - INFO - app.common.logger - logger loaded successfully!
+2025-03-02 00:48:45,998 - INFO - app.common.logger - main function started
+2025-03-02 00:48:48,627 - INFO - app.common.logger - Connected to MetaTrader 5. Starting the trading loop for EURUSD.
+2025-03-02 00:48:48,627 - INFO - app.common.logger - Strategy A executed
+2025-03-02 00:49:46,140 - INFO - app.common.logger - logger loaded successfully!
+2025-03-02 00:49:54,299 - INFO - app.common.logger - main function started
+2025-03-02 00:49:56,726 - INFO - app.common.logger - Connected to MetaTrader 5. Starting the trading loop for EURUSD.
+2025-03-02 00:49:56,726 - INFO - app.common.logger - Strategy A executed
+2025-03-02 00:52:11,505 - INFO - app.common.logger - logger loaded successfully!
+2025-03-02 00:52:19,519 - INFO - app.common.logger - main function started
+2025-03-02 00:52:22,127 - INFO - app.common.logger - Connected to MetaTrader 5. Starting the trading loop for EURUSD.
+2025-03-02 00:52:22,127 - INFO - app.common.logger - Strategy A executed
+2025-03-02 00:54:56,670 - INFO - app.common.logger - Waiting for 308.33 seconds until the next hourly candle...
+2025-03-02 18:28:50,535 - INFO - app.common.logger - logger loaded successfully!
+2025-03-02 19:27:57,158 - INFO - app.common.logger - logger loaded successfully!
+2025-03-02 19:28:06,657 - INFO - app.common.logger - Robot started
+2025-03-02 19:28:11,017 - INFO - app.common.logger - MetaTrader 5 initiated successfully!
+2025-03-02 19:28:11,330 - INFO - app.common.logger - Strategy A in progress
+2025-03-02 19:29:46,502 - INFO - app.common.logger - logger loaded successfully!
+2025-03-02 19:29:55,907 - INFO - app.common.logger - Robot started
+2025-03-02 19:30:10,467 - INFO - app.common.logger - MetaTrader 5 initiated successfully!
+2025-03-02 19:30:10,762 - INFO - app.common.logger - Strategy A in progress
+2025-03-02 19:30:39,131 - INFO - app.common.logger - logger loaded successfully!
+2025-03-02 19:30:48,312 - INFO - app.common.logger - Robot started
+2025-03-02 19:30:50,671 - INFO - app.common.logger - MetaTrader 5 initiated successfully!
+2025-03-02 19:30:50,913 - INFO - app.common.logger - Strategy A in progress
+2025-03-02 19:32:16,374 - INFO - app.common.logger - logger loaded successfully!
+2025-03-02 19:32:25,688 - INFO - app.common.logger - Robot started
+2025-03-02 19:32:28,038 - INFO - app.common.logger - MetaTrader 5 initiated successfully!
+2025-03-02 19:32:28,278 - INFO - app.common.logger - Strategy A in progress
+2025-03-02 19:34:09,066 - INFO - app.common.logger - logger loaded successfully!
+2025-03-02 19:34:18,221 - INFO - app.common.logger - Robot started
+2025-03-02 19:34:20,466 - INFO - app.common.logger - MetaTrader 5 initiated successfully!
+2025-03-02 19:34:20,707 - INFO - app.common.logger - Strategy A in progress
+2025-03-02 19:35:51,039 - INFO - app.common.logger - logger loaded successfully!
+2025-03-02 19:36:00,397 - INFO - app.common.logger - Robot started
+2025-03-02 19:36:02,744 - INFO - app.common.logger - MetaTrader 5 initiated successfully!
+2025-03-02 19:36:02,996 - INFO - app.common.logger - Strategy A in progress
+2025-03-02 19:40:13,628 - INFO - app.common.logger - logger loaded successfully!
+2025-03-02 19:40:22,976 - INFO - app.common.logger - Robot started
+2025-03-02 19:40:25,211 - INFO - app.common.logger - MetaTrader 5 initiated successfully!
+2025-03-02 19:40:25,458 - INFO - app.common.logger - Strategy A in progress
+2025-03-02 19:40:31,827 - INFO - app.common.logger - order stablished OrderSendResult(retcode=10018, deal=0, order=0, volume=0.0, price=0.0, bid=0.0, ask=0.0, comment='Market closed', request_id=3146190060, retcode_external=0, request=TradeRequest(action=1, magic=234000, order=0, symbol='EURUSD', volume=0.1, price=1.0376, stoplimit=0.0, sl=0.0, tp=0.0, deviation=20, type=0, type_filling=1, type_time=0, expiration=0, comment='Python automated trade', position=0, position_by=0))
+2025-03-02 19:40:31,827 - INFO - app.common.logger - Waiting for 1173.17 seconds until the next hourly candle...
+2025-03-02 19:44:52,790 - INFO - app.common.logger - logger loaded successfully!
+2025-03-02 19:45:02,077 - INFO - app.common.logger - Robot started
+2025-03-02 19:45:04,325 - INFO - app.common.logger - MetaTrader 5 initiated successfully!
+2025-03-02 19:45:04,565 - INFO - app.common.logger - Strategy A in progress, this strategy trades hourly...
+2025-03-02 19:45:04,565 - INFO - app.common.logger - Current open price of the candle: 1.03743
+2025-03-02 19:45:04,711 - INFO - app.common.logger - predicted close price of the next candle: [[1.03878377]]
+2025-03-02 19:45:04,711 - INFO - app.common.logger - strategy decided to BUY
+2025-03-02 19:45:04,813 - INFO - app.common.logger - order stablished OrderSendResult(retcode=10018, deal=0, order=0, volume=0.0, price=0.0, bid=0.0, ask=0.0, comment='Market closed', request_id=2026993347, retcode_external=0, request=TradeRequest(action=1, magic=234000, order=0, symbol='EURUSD', volume=0.1, price=1.0376, stoplimit=0.0, sl=0.0, tp=0.0, deviation=20, type=0, type_filling=1, type_time=0, expiration=0, comment='Python automated trade', position=0, position_by=0))
+2025-03-02 19:45:04,813 - INFO - app.common.logger - Waiting for 900.19 seconds until the next hourly candle...
+2025-03-03 02:19:24,231 - INFO - app.common.logger - logger loaded successfully!
+2025-03-03 02:20:08,654 - INFO - app.common.logger - Robot started
+2025-03-03 02:20:12,933 - INFO - app.common.logger - MetaTrader 5 initiated successfully!
+2025-03-03 02:20:13,188 - INFO - app.common.logger - Strategy A in progress, this strategy trades hourly...
+2025-03-03 02:20:13,188 - INFO - app.common.logger - Current open price of the candle: 1.04007
+2025-03-03 02:21:36,330 - INFO - app.common.logger - predicted close price of the next candle: [[1.04154095]]
+2025-03-03 02:21:38,530 - INFO - app.common.logger - strategy decided to BUY
+2025-03-03 02:21:39,173 - INFO - app.common.logger - order stablished OrderSendResult(retcode=10009, deal=52139440046, order=52184518814, volume=0.1, price=1.04037, bid=1.04007, ask=1.04037, comment='Request executed', request_id=561047365, retcode_external=0, request=TradeRequest(action=1, magic=234000, order=0, symbol='EURUSD', volume=0.1, price=1.04037, stoplimit=0.0, sl=0.0, tp=0.0, deviation=20, type=0, type_filling=1, type_time=0, expiration=0, comment='Python automated trade', position=0, position_by=0))
+2025-03-03 02:21:43,521 - INFO - app.common.logger - Waiting for 2301.48 seconds until the next hourly candle...
+2025-03-03 02:25:14,275 - INFO - app.common.logger - logger loaded successfully!
+2025-03-03 02:25:43,587 - INFO - app.common.logger - logger loaded successfully!
+2025-03-03 02:25:46,610 - INFO - app.common.logger - order stablished OrderSendResult(retcode=10004, deal=0, order=0, volume=0.0, price=0.0, bid=1.04006, ask=1.04036, comment='Requote', request_id=2070233736, retcode_external=0, request=TradeRequest(action=1, magic=234000, order=0, symbol='EURUSD', volume=0.1, price=1.04036, stoplimit=0.0, sl=0.0, tp=0.0, deviation=20, type=1, type_filling=1, type_time=0, expiration=0, comment='Python automated trade', position=52184518814, position_by=0))
+2025-03-03 02:26:10,042 - INFO - app.common.logger - logger loaded successfully!
+2025-03-03 02:26:12,365 - INFO - app.common.logger - order stablished OrderSendResult(retcode=10004, deal=0, order=0, volume=0.0, price=0.0, bid=1.04007, ask=1.04037, comment='Requote', request_id=3574011306, retcode_external=0, request=TradeRequest(action=1, magic=234000, order=0, symbol='EURUSD', volume=0.1, price=1.04037, stoplimit=0.0, sl=0.0, tp=0.0, deviation=20, type=1, type_filling=1, type_time=0, expiration=0, comment='Python automated trade', position=52184518814, position_by=0))
+2025-03-03 02:26:12,365 - INFO - app.common.logger - all positions closed
+2025-03-03 02:26:54,471 - INFO - app.common.logger - logger loaded successfully!
+2025-03-03 02:26:56,923 - INFO - app.common.logger - order stablished OrderSendResult(retcode=10004, deal=0, order=0, volume=0.0, price=0.0, bid=1.04016, ask=1.04046, comment='Requote', request_id=1954865645, retcode_external=0, request=TradeRequest(action=1, magic=234000, order=0, symbol='EURUSD', volume=0.1, price=1.04046, stoplimit=0.0, sl=0.0, tp=0.0, deviation=20, type=1, type_filling=1, type_time=0, expiration=0, comment='Python automated trade', position=52184518814, position_by=0))
+2025-03-03 02:26:56,923 - INFO - app.common.logger - all positions closed OrderSendResult(retcode=10004, deal=0, order=0, volume=0.0, price=0.0, bid=1.04016, ask=1.04046, comment='Requote', request_id=1954865645, retcode_external=0, request=TradeRequest(action=1, magic=234000, order=0, symbol='EURUSD', volume=0.1, price=1.04046, stoplimit=0.0, sl=0.0, tp=0.0, deviation=20, type=1, type_filling=1, type_time=0, expiration=0, comment='Python automated trade', position=52184518814, position_by=0))
+2025-03-03 02:27:42,597 - INFO - app.common.logger - logger loaded successfully!
+2025-03-03 02:27:44,929 - INFO - app.common.logger - order stablished OrderSendResult(retcode=10004, deal=0, order=0, volume=0.0, price=0.0, bid=1.0401, ask=1.0404, comment='Requote', request_id=135265866, retcode_external=0, request=TradeRequest(action=1, magic=234000, order=0, symbol='EURUSD', volume=0.1, price=1.0404, stoplimit=0.0, sl=0.0, tp=0.0, deviation=20, type=1, type_filling=1, type_time=0, expiration=0, comment='Python automated trade', position=52184518814, position_by=0))
+2025-03-03 02:27:44,929 - INFO - app.common.logger - position closed OrderSendResult(retcode=10004, deal=0, order=0, volume=0.0, price=0.0, bid=1.0401, ask=1.0404, comment='Requote', request_id=135265866, retcode_external=0, request=TradeRequest(action=1, magic=234000, order=0, symbol='EURUSD', volume=0.1, price=1.0404, stoplimit=0.0, sl=0.0, tp=0.0, deviation=20, type=1, type_filling=1, type_time=0, expiration=0, comment='Python automated trade', position=52184518814, position_by=0))
+2025-03-03 02:28:21,016 - INFO - app.common.logger - logger loaded successfully!
+2025-03-03 02:31:15,210 - INFO - app.common.logger - order stablished OrderSendResult(retcode=10021, deal=0, order=0, volume=0.0, price=0.0, bid=0.0, ask=0.0, comment='No prices', request_id=0, retcode_external=0, request=TradeRequest(action=1, magic=234000, order=0, symbol='EURUSD', volume=0.1, price=1.04047, stoplimit=0.0, sl=0.0, tp=0.0, deviation=20, type=1, type_filling=1, type_time=0, expiration=0, comment='Python automated trade', position=52184518814, position_by=0))
+2025-03-03 02:32:49,829 - INFO - app.common.logger - logger loaded successfully!
+2025-03-03 02:32:52,958 - INFO - app.common.logger - order stablished OrderSendResult(retcode=10009, deal=52139469729, order=52184547222, volume=0.1, price=1.04008, bid=1.04008, ask=1.04011, comment='Request executed', request_id=1597019661, retcode_external=0, request=TradeRequest(action=1, magic=234000, order=0, symbol='EURUSD', volume=0.1, price=1.04011, stoplimit=0.0, sl=0.0, tp=0.0, deviation=20, type=1, type_filling=1, type_time=0, expiration=0, comment='Python automated trade', position=52184518814, position_by=0))
+2025-03-03 02:33:13,225 - INFO - app.common.logger - position closed OrderSendResult(retcode=10009, deal=52139469729, order=52184547222, volume=0.1, price=1.04008, bid=1.04008, ask=1.04011, comment='Request executed', request_id=1597019661, retcode_external=0, request=TradeRequest(action=1, magic=234000, order=0, symbol='EURUSD', volume=0.1, price=1.04011, stoplimit=0.0, sl=0.0, tp=0.0, deviation=20, type=1, type_filling=1, type_time=0, expiration=0, comment='Python automated trade', position=52184518814, position_by=0))
+2025-03-03 02:51:18,444 - INFO - app.common.logger - logger loaded successfully!
+2025-03-03 02:51:36,133 - INFO - app.common.logger - logger loaded successfully!
+2025-03-03 02:51:45,599 - INFO - app.common.logger - Robot started
+2025-03-03 02:51:47,894 - INFO - app.common.logger - MetaTrader 5 initiated successfully!
+2025-03-03 02:51:48,158 - INFO - app.common.logger - Strategy A in progress, this strategy trades hourly...
+2025-03-03 02:51:48,158 - INFO - app.common.logger - Current open price of the candle: 1.04156
+2025-03-03 03:00:06,655 - INFO - app.common.logger - logger loaded successfully!
+2025-03-03 03:00:15,969 - INFO - app.common.logger - Robot started
+2025-03-03 03:00:18,431 - INFO - app.common.logger - MetaTrader 5 initiated successfully!
+2025-03-03 03:00:18,659 - INFO - app.common.logger - Strategy A in progress, this strategy trades hourly...
+2025-03-03 03:00:18,659 - INFO - app.common.logger - Current open price of the candle: 1.04159
