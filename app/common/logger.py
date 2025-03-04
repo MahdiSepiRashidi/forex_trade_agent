@@ -1,3 +1,5 @@
+"""The entity helping us to log messages during the process in a log file. the logs are in logs/app.log folder
+to use it import LOGGER object from here"""
 import logging
 from app.common.config import CONFIG
 

@@ -11,8 +11,11 @@ from app.strategy.strategy_factory import get_strategy
 
 def main():
     LOGGER.info("Robot started")
+    print("Starting Up the Robot...")
     # initiating the strategy
     initiate_MetaTrader5()
+
+    #CONFIG.STRATEGY is the name of the strategy user choosed in config.ini file
     strategy = get_strategy(CONFIG.STRATEGY)
     strategy.execute()
 

@@ -1,3 +1,5 @@
+"""This module is in charge of loading the configuration from the config.ini file and instanciate the CONFIG object.
+to access a config value, import CONFIG from here and use CONFIG.<config_name>"""
 import configparser
 
 

@@ -1,4 +1,4 @@
-# strategy_factory.py
+'''This module is in charge of creating the requested strategy object.'''
 from app.strategy.strategy_a import StrategyA
 
 
