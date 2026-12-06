@@ -4,10 +4,11 @@ import MetaTrader5 as mt5
 from app.common.logger import LOGGER
 
 def initiate_MetaTrader5():
-    """initializes the MetaTrader5 application and returns the last error code if any."""
+    """initializes the MetaTrader5 application and raises if it fails."""
     if not mt5.initialize():
-        print("initialize() failed, error code =", mt5.last_error())
-        LOGGER.error("failed to run MetaTrader5 application, error code =", mt5.last_error())
-        return mt5.last_error()
-    
-    LOGGER.info(f"MetaTrader 5 initiated successfully!")
+        error = mt5.last_error()
+        print("initialize() failed, error code =", error)
+        LOGGER.error(f"failed to run MetaTrader5 application, error code = {error}")
+        raise RuntimeError(f"Failed to initialize MetaTrader5: {error}")
+
+    LOGGER.info("MetaTrader 5 initiated successfully!")

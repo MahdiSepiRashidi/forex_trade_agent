@@ -9,6 +9,7 @@ from app.common.singleton import Singleton
 class Logger(metaclass=Singleton):
     """The entity helping us to log messages during the process in a log file."""
     def __init__(self, log_file_path=CONFIG.LOG_FILE) -> None:
+        CONFIG.LOG_DIR.mkdir(parents=True, exist_ok=True)
         logging.basicConfig(level=logging.INFO,
                             format='%(asctime)s - %(levelname)s - %(name)s - %(message)s',
                             filename=log_file_path)

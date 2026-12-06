@@ -30,10 +30,10 @@ class StrategyA(BaseStrategy):
                                                                                timeframe=mt5.TIMEFRAME_H1)
             LOGGER.info(f"Current open price of the candle: {self.current_open_price}")
 
-            #export the last 10 candles Open, High, Low, Close price for the predictor module
-            self.historical_rates = self.data_handler.get_historical_rates_strategyA(symbol=self.market_symbol, 
-                                                                                     timeframe=mt5.TIMEFRAME_H1, 
-                                                                                     start_position=0, 
+            #export the last 10 completed candles Open, High, Low, Close price for the predictor module
+            self.historical_rates = self.data_handler.get_historical_rates_strategyA(symbol=self.market_symbol,
+                                                                                     timeframe=mt5.TIMEFRAME_H1,
+                                                                                     start_position=1,
                                                                                      count_back=10)
             
             #using historical data exported to predict the close price of the current open candle
@@ -74,12 +74,13 @@ class StrategyA(BaseStrategy):
     def __act(self, action):
         """if action is to buy, it will buy 10% of the assets. 
         if action is to sell, it will sell all openned positions"""
+        current_price = self.data_handler.get_current_price()
+
         if action == "BUY":
-            self.current_price = self.data_handler.get_current_price()
             self.broker.buy_meta_trader(
-                volume=0.1, price=self.current_price, sl=0.0, tp=0.0)
-        
-        elif self.action == "SELL":
+                volume=0.1, price=current_price, sl=0.0, tp=0.0)
+
+        elif action == "SELL":
             # close all positions
-            self.broker.close_all_positions(self.current_price)
+            self.broker.close_all_positions(current_price)
     

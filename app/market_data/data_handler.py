@@ -18,12 +18,15 @@ class DataHandler:
                     start_position (int): The position to start retrieving rates from.
                     count_back (int): The number of rates to retrieve.
                 Returns:
-                    list: A list of rates data (time, open, high, low, close) for the specified symbol and timeframe.
+                    np.ndarray: Rates with columns (time, open, close, low, high).
                 """
         rates = mt5.copy_rates_from_pos(symbol, timeframe, start_position, count_back)
-        if rates is None or len(rates) < 1:
-            LOGGER.error(f"Failed to get current candle for {symbol}. Error code: {mt5.last_error()}")
-            return mt5.last_error()
+        if rates is None or len(rates) < count_back:
+            error = mt5.last_error()
+            LOGGER.error(
+                f"Failed to get {count_back} rates for {symbol}. Error code: {error}")
+            raise RuntimeError(
+                f"Failed to get {count_back} rates for {symbol}: {error}")
 
 
 
@@ -43,9 +46,10 @@ class DataHandler:
     def get_current_open_price(self, symbol=CONFIG.SYMBOL, timeframe=mt5.TIMEFRAME_H1) -> float:
         """Retrieves the current open price for the specified symbol and timeframe"""
         rates = self.get_recent_rates(timeframe=timeframe, symbol=symbol, start_position=0, count_back=1)
-        return rates[0][4]
+        # Columns after get_recent_rates are: time, open, close, low, high
+        return rates[0][1]
     
-    def get_historical_rates_strategyA(self, symbol=CONFIG.SYMBOL, timeframe=mt5.TIMEFRAME_H1, start_position=0, count_back=10) -> np.ndarray:
+    def get_historical_rates_strategyA(self, symbol=CONFIG.SYMBOL, timeframe=mt5.TIMEFRAME_H1, start_position=1, count_back=10) -> np.ndarray:
         """Retrieves the historical rates for the specified symbol and timeframe compatible with the strategyA"""
         rates = self.get_recent_rates(timeframe=timeframe, symbol=symbol, start_position=start_position, count_back=count_back)
 

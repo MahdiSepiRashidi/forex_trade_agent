@@ -1,9 +1,13 @@
+# Required repository secrets:
+#   VPS_HOST, VPS_USER, VPS_SSH_KEY, VPS_PORT
+#
+# This workflow is manual-only. For a long-running deployment, prefer a
+# Windows Scheduled Task or service and restart that instead of a raw process.
+
 name: Deploy to Windows VPS
 
 on:
-  push:
-    branches:
-      - main  # Trigger deployment on pushes to main
+  workflow_dispatch:
 
 jobs:
   deploy:
@@ -11,23 +15,28 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Deploy to Windows VPS via SSH
-        uses: appleboy/ssh-action@v1.0.0
+        uses: appleboy/ssh-action@v1.0.3
         with:
           host: ${{ secrets.VPS_HOST }}
           username: ${{ secrets.VPS_USER }}
           key: ${{ secrets.VPS_SSH_KEY }}
           port: ${{ secrets.VPS_PORT }}
+          command_timeout: 20m
+          script_stop: true
           script: |
-            cd C:\Users\Administrator\forex_trade_agent  REM Change to your actual project directory
+            cd /d C:\Users\Administrator\forex_trade_agent
+
+            REM Stop only the process started by the previous deployment.
+            powershell -NoProfile -Command "if (Test-Path .app.pid) { $appPid = Get-Content .app.pid; Stop-Process -Id $appPid -Force -ErrorAction SilentlyContinue; Remove-Item .app.pid -Force }"
+
             git pull origin main
-            REM Check if .venv exists; if not, create it
-            if not exist ".venv\Scripts\activate.bat" (
-                python -m venv .venv
-            )
+            if not exist ".venv\Scripts\python.exe" python -m venv .venv
             call .venv\Scripts\activate.bat
+            python -m pip install --upgrade pip
             pip install -r requirements.txt
-            REM Optionally, stop any running instance of your app
-            taskkill /F /IM python.exe
+
+            REM Start the app detached and record its PID.
+            powershell -NoProfile -Command "$p = Start-Process -FilePath '.venv\Scripts\python.exe' -ArgumentList '-u','-m','app.main' -WorkingDirectory (Get-Location).Path -WindowStyle Hidden -PassThru; $p.Id | Out-File -Encoding ascii .app.pid"

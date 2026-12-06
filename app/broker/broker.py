@@ -16,7 +16,11 @@ class Broker:
                                              order_type=mt5.ORDER_TYPE_SELL, price=price, 
                                              sl=sl, tp=tp, ticket=ticket)
     def close_all_positions(self, current_price):
-        positions = mt5.positions_get()
+        positions = mt5.positions_get(symbol=CONFIG.SYMBOL)
+        if not positions:
+            LOGGER.info(f"No open {CONFIG.SYMBOL} positions to close")
+            return
+
         for position in positions:
             symbol = position.symbol
             ticket = position.ticket

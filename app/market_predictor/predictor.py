@@ -5,12 +5,14 @@ import pandas as pd
 from sklearn.preprocessing import MinMaxScaler
 import numpy as np
 
+from app.common.config import CONFIG
+
 
 
 class Predictor:
     def __init__(self):
         #Loading the prediction model
-        self.model = tf.keras.models.load_model(r"app\static\trained_model_prototype.h5", 
+        self.model = tf.keras.models.load_model(str(CONFIG.MODEL_PATH),
                                    compile=False)  # Skip loading compilation info if it's causing issues
         self.model.compile(optimizer='adam', loss=MeanSquaredError(), metrics=['mse'])
 
@@ -42,7 +44,7 @@ class Predictor:
 
     def __get_scaler_strategy_a(self):
         #using the original dataset for the trained model to calculate the scaler
-        data = pd.read_csv('Prototypes\EURUSD_Candlestick_1_Hour_BID_01.01.2019-22.02.2025.csv', parse_dates=['Date'])
+        data = pd.read_csv(CONFIG.DATASET_PATH, parse_dates=['Date'])
         #sort the data
         data.sort_values('Date', inplace=True)
 

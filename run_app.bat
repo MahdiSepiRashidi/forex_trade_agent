@@ -1,4 +1,8 @@
 @echo off
+REM Ensure the log file exists before tailing it
+if not exist logs mkdir logs
+if not exist logs\app.log type nul > logs\app.log
+
 REM Activate the Python virtual environment
 call .venv\Scripts\activate.bat
 
